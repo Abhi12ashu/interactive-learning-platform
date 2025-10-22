@@ -1,0 +1,242 @@
+// src/data/mockData.js
+export const learningData = {
+  courses: [
+    {
+      id: 1,
+      title: "React Masterclass",
+      description:
+        "Learn React from basics to advanced concepts with hands-on projects and real-world applications.",
+      category: "web-development",
+      difficulty: "intermediate",
+      duration: "12 hours",
+      enrolled: 2543,
+      rating: 4.8,
+      gradient: "linear-gradient(135deg, #667eea 0%, #764ba2 100%)",
+      lessons: [
+        {
+          id: 1,
+          title: "Introduction to React",
+          duration: "30 min",
+          type: "video",
+        },
+        {
+          id: 2,
+          title: "JSX and Components",
+          duration: "45 min",
+          type: "video",
+        },
+        {
+          id: 3,
+          title: "State and Props",
+          duration: "60 min",
+          type: "interactive",
+        },
+        { id: 4, title: "Hooks Deep Dive", duration: "90 min", type: "video" },
+        {
+          id: 5,
+          title: "Project: Todo App",
+          duration: "120 min",
+          type: "project",
+        },
+      ],
+    },
+    {
+      id: 2,
+      title: "Advanced JavaScript",
+      description:
+        "Master advanced JavaScript concepts including closures, prototypes, and async programming.",
+      category: "programming",
+      difficulty: "advanced",
+      duration: "18 hours",
+      enrolled: 1876,
+      rating: 4.9,
+      gradient: "linear-gradient(135deg, #f093fb 0%, #f5576c 100%)",
+      lessons: [
+        {
+          id: 1,
+          title: "Closures and Scope",
+          duration: "45 min",
+          type: "video",
+        },
+        {
+          id: 2,
+          title: "Prototypal Inheritance",
+          duration: "60 min",
+          type: "interactive",
+        },
+        {
+          id: 3,
+          title: "Async/Await Patterns",
+          duration: "75 min",
+          type: "video",
+        },
+        {
+          id: 4,
+          title: "Memory Management",
+          duration: "50 min",
+          type: "video",
+        },
+      ],
+    },
+    {
+      id: 3,
+      title: "UI/UX Design Fundamentals",
+      description:
+        "Learn the principles of user interface and experience design with practical examples.",
+      category: "design",
+      difficulty: "beginner",
+      duration: "8 hours",
+      enrolled: 3241,
+      rating: 4.7,
+      gradient: "linear-gradient(135deg, #4facfe 0%, #00f2fe 100%)",
+      lessons: [
+        { id: 1, title: "Design Thinking", duration: "40 min", type: "video" },
+        {
+          id: 2,
+          title: "Color Theory",
+          duration: "35 min",
+          type: "interactive",
+        },
+        {
+          id: 3,
+          title: "Typography Basics",
+          duration: "45 min",
+          type: "video",
+        },
+        {
+          id: 4,
+          title: "Design Project",
+          duration: "120 min",
+          type: "project",
+        },
+      ],
+    },
+    {
+      id: 4,
+      title: "Spring Boot API Development",
+      description:
+        "Build robust REST APIs with Spring Boot, Security, and Database integration.",
+      category: "backend",
+      difficulty: "intermediate",
+      duration: "15 hours",
+      enrolled: 1567,
+      rating: 4.8,
+      gradient: "linear-gradient(135deg, #43e97b 0%, #38f9d7 100%)",
+      lessons: [
+        {
+          id: 1,
+          title: "Spring Boot Setup",
+          duration: "30 min",
+          type: "video",
+        },
+        {
+          id: 2,
+          title: "REST Controllers",
+          duration: "45 min",
+          type: "interactive",
+        },
+        {
+          id: 3,
+          title: "Database Integration",
+          duration: "60 min",
+          type: "video",
+        },
+        {
+          id: 4,
+          title: "Security Implementation",
+          duration: "75 min",
+          type: "video",
+        },
+      ],
+    },
+    {
+      id: 5,
+      title: "Data Structures & Algorithms",
+      description:
+        "Master essential data structures and algorithms for technical interviews.",
+      category: "computer-science",
+      difficulty: "advanced",
+      duration: "20 hours",
+      enrolled: 2987,
+      rating: 4.9,
+      gradient: "linear-gradient(135deg, #fa709a 0%, #fee140 100%)",
+      lessons: [
+        {
+          id: 1,
+          title: "Arrays and Strings",
+          duration: "50 min",
+          type: "video",
+        },
+        {
+          id: 2,
+          title: "Linked Lists",
+          duration: "65 min",
+          type: "interactive",
+        },
+        { id: 3, title: "Trees and Graphs", duration: "80 min", type: "video" },
+        {
+          id: 4,
+          title: "Dynamic Programming",
+          duration: "90 min",
+          type: "video",
+        },
+      ],
+    },
+    {
+      id: 6,
+      title: "DevOps with Docker & Kubernetes",
+      description:
+        "Learn containerization and orchestration with Docker and Kubernetes in production environments.",
+      category: "devops",
+      difficulty: "intermediate",
+      duration: "14 hours",
+      enrolled: 1423,
+      rating: 4.7,
+      gradient: "linear-gradient(135deg, #a8edea 0%, #fed6e3 100%)",
+      lessons: [
+        {
+          id: 1,
+          title: "Docker Fundamentals",
+          duration: "40 min",
+          type: "video",
+        },
+        {
+          id: 2,
+          title: "Container Orchestration",
+          duration: "55 min",
+          type: "interactive",
+        },
+        {
+          id: 3,
+          title: "Kubernetes in Production",
+          duration: "70 min",
+          type: "video",
+        },
+        { id: 4, title: "CI/CD Pipeline", duration: "85 min", type: "project" },
+      ],
+    },
+  ],
+  achievements: [
+    {
+      id: 1,
+      title: "First Steps",
+      description: "Complete your first lesson",
+      icon: "🎯",
+      unlocked: true,
+    },
+    {
+      id: 2,
+      title: "Quick Learner",
+      description: "Complete 5 lessons in one day",
+      icon: "⚡",
+      unlocked: false,
+    },
+    {
+      id: 3,
+      title: "Course Master",
+      description: "Complete an entire course",
+      icon: "🏆",
+      unlocked: false,
+    },
+  ],
+};
